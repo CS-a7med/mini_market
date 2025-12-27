@@ -1,0 +1,14 @@
+# flutter_native_splash-development.yaml
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: D:\my_flutter\mini_market\assets\images\splash.png
+  # branding: D:\my_flutter\mini_market\assets\images\Group 2.png
+  # color_dark: "#1C1C1C"
+  # image_dark: D:\my_flutter\mini_market\assets\images\test.png
+  # branding_dark: D:\my_flutter\mini_market\assets\images\test.png
+
+  android_12:
+    image: D:\my_flutter\mini_market\assets\images\Group 1.png
+    icon_background_color: "#FFFFFF"
+    #image_dark: D:\my_flutter\mini_market\assets\images\test.png
+    #icon_background_color_dark: "#1C1C1C"

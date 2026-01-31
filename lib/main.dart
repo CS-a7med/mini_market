@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:mini_market/constants/apptheme.dart';
 import 'package:mini_market/screens/home_screen.dart';
 import 'package:mini_market/screens/login_screen.dart';
 void main() {
@@ -16,6 +17,7 @@ class MyApp extends StatelessWidget {
         '/': (context) => LoginScreen(),
         '/home': (context) => HomeScreen(),
       },
+      theme: AppTheme.lightTheme,
       debugShowCheckedModeBanner: false,
     );
   }
